@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dv_primary">#0F6FB0</color>
+    <color name="dv_primary_dark">#0A5486</color>
+    <color name="dv_accent">#22B8A2</color>
+    <color name="dv_background">#F5F8FA</color>
+    <color name="dv_surface">#FFFFFF</color>
+    <color name="dv_error">#D32F2F</color>
+    <color name="dv_text_primary">#1B1F23</color>
+    <color name="dv_text_secondary">#5B6570</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

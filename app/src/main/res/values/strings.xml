@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DentVision Pacientes</string>
+
+    <!-- Login -->
+    <string name="login_title">DentVision</string>
+    <string name="login_subtitle">Módulo de Pacientes</string>
+    <string name="login_username_hint">Usuario</string>
+    <string name="login_password_hint">Contraseña</string>
+    <string name="login_button">Ingresar</string>
+    <string name="login_error_empty">Ingrese usuario y contraseña</string>
+    <string name="login_error_invalid">Usuario o contraseña incorrectos</string>
+    <string name="login_hint_demo">Demo: admin / admin123</string>
+
+    <!-- Listado -->
+    <string name="list_title">Pacientes</string>
+    <string name="list_empty">No hay pacientes registrados.\nToque + para agregar uno.</string>
+    <string name="list_add_content_description">Agregar paciente</string>
+    <string name="menu_logout">Cerrar sesión</string>
+    <string name="delete_confirm_title">Eliminar paciente</string>
+    <string name="delete_confirm_message">¿Desea eliminar a %1$s? Esta acción no se puede deshacer.</string>
+    <string name="delete_confirm_yes">Eliminar</string>
+    <string name="delete_confirm_no">Cancelar</string>
+    <string name="paciente_deleted">Paciente eliminado</string>
+
+    <!-- Formulario -->
+    <string name="form_title_new">Nuevo paciente</string>
+    <string name="form_title_edit">Editar paciente</string>
+    <string name="form_nombre_hint">Nombre completo *</string>
+    <string name="form_cedula_hint">Cédula / documento *</string>
+    <string name="form_fecha_nacimiento_hint">Fecha de nacimiento (dd/MM/aaaa) *</string>
+    <string name="form_telefono_hint">Teléfono *</string>
+    <string name="form_email_hint">Correo electrónico</string>
+    <string name="form_direccion_hint">Dirección</string>
+    <string name="form_notas_hint">Notas / motivo de consulta</string>
+    <string name="form_save_button">Guardar</string>
+
+    <string name="error_required">Este campo es obligatorio</string>
+    <string name="error_nombre_length">El nombre debe tener entre 3 y 80 caracteres</string>
+    <string name="error_cedula_length">La cédula debe tener entre 6 y 15 dígitos</string>
+    <string name="error_cedula_numeric">La cédula solo debe contener números</string>
+    <string name="error_telefono_length">El teléfono debe tener entre 7 y 15 dígitos</string>
+    <string name="error_telefono_numeric">El teléfono solo debe contener números</string>
+    <string name="error_fecha_formato">Use el formato dd/MM/aaaa</string>
+    <string name="error_fecha_futura">La fecha de nacimiento no puede ser futura</string>
+    <string name="error_email_formato">Correo electrónico inválido</string>
+    <string name="paciente_saved">Paciente guardado correctamente</string>
+</resources>
